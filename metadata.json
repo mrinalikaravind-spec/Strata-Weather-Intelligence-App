@@ -1,0 +1,6 @@
+{
+  "name": "Strata Weather",
+  "description": "Responsive Weather Intelligence dashboard powered by live Open-Meteo geocoding and 7-day forecast telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
